@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClearView Window Cleaning | GTA</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+body { margin:0; font-family:Inter,sans-serif; background:#f5f7fa; color:#222 }
+header { background:url('https://images.unsplash.com/photo-1599619351208-3e6c839d6828') center/cover; color:white; padding:80px 20px; text-align:center }
+header h1 { font-size:40px; margin-bottom:10px }
+header p { font-size:18px }
+.btn { background:#1e90ff; color:white; padding:14px 24px; border-radius:6px; text-decoration:none; display:inline-block; margin-top:20px }
+section { padding:60px 20px; max-width:1100px; margin:auto }
+.services, .testimonials { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px }
+.card { background:white; padding:25px; border-radius:10px; box-shadow:0 5px 15px rgba(0,0,0,.1) }
+form input, form textarea { width:100%; padding:12px; margin-bottom:12px; border-radius:6px; border:1px solid #ccc }
+footer { background:#222; color:white; text-align:center; padding:20px }
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>ClearView Window Cleaning</h1>
+<p>Professional Residential & Commercial Window Cleaning</p>
+<p><strong>Serving the GTA</strong></p>
+<a href="tel:2898230898" class="btn">Call or Text for a Free Quote</a>
+</header>
+
+<section>
+<h2>Our Services</h2>
+<div class="services">
+<div class="card">Interior & Exterior Window Cleaning</div>
+<div class="card">Screen Cleaning</div>
+<div class="card">Track & Sill Cleaning</div>
+<div class="card">Storefront & Commercial Windows</div>
+</div>
+</section>
+
+<section>
+<h2>Why Choose Us</h2>
+<div class="services">
+<div class="card"> Reliable & Professional</div>
+<div class="card"> Streak-Free Results</div>
+<div class="card"> Affordable Pricing</div>
+<div class="card"> Satisfaction Guaranteed</div>
+</div>
+</section>
+
+<section>
+<h2>Customer Feedback</h2>
+<p><em>Sample testimonials for demonstration purposes.</em></p>
+<div class="testimonials">
+<div class="card">“Very professional service and excellent results.”</div>
+<div class="card">“Windows looked brand new after cleaning.”</div>
+<div class="card">“Fast, friendly, and affordable.”</div>
+</div>
+</section>
+
+<section>
+<h2>Request a Free Quote</h2>
+<form>
+<input type="text" placeholder="Your Name">
+<input type="tel" placeholder="Phone Number">
+<textarea rows="4" placeholder="Tell us about your job"></textarea>
+<button class="btn">Send Request</button>
+</form>
+</section>
+
+<footer>
+<p>Serving the Greater Toronto Area</p>
+<p> 289-823-0898</p>
+<p>© 2026 ClearView Window Cleaning</p>
+</footer>
